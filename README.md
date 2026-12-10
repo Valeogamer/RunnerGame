@@ -122,3 +122,4 @@ node test/smoke.js   # или: npm test
 ## Лицензия
 
 [MIT](LICENSE) © 2026 Valeogamer
+OOOPSsssss.............
