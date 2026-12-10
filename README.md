@@ -1,4 +1,4 @@
-# Subway Rush
+# NoSubway Rush
 
 [![tests](https://github.com/Valeogamer/RunnerGame/actions/workflows/tests.yml/badge.svg)](https://github.com/Valeogamer/RunnerGame/actions/workflows/tests.yml)
 [![deploy-pages](https://github.com/Valeogamer/RunnerGame/actions/workflows/pages.yml/badge.svg)](https://github.com/Valeogamer/RunnerGame/actions/workflows/pages.yml)
